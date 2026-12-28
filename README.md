@@ -205,4 +205,4 @@ survive), and leaves any dish not in its ID map untouched.
 
 ## License
 
-Released under the [MIT License](LICENSE). © 2026 SarahUniverse
+Released under the [MIT License](LICENSE). © 2027 SarahUniverse
